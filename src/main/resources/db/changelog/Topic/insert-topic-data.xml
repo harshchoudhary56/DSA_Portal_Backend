@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="insert-tbl_topic-data_16_09_2025_07_30" author="${author1}" context="${context_development}">
+        <comment>Inserting Topic </comment>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Arrays and Dynamic Arrays"/>
+            <column name="sub_section_id" value="2"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Mathematics"/>
+            <column name="sub_section_id" value="2"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Time and Space Complexities"/>
+            <column name="sub_section_id" value="2"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Recursion"/>
+            <column name="sub_section_id" value="2"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Backtracking"/>
+            <column name="sub_section_id" value="2"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Searching"/>
+            <column name="sub_section_id" value="3"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Sorting Algorithms"/>
+            <column name="sub_section_id" value="3"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Two Pointers"/>
+            <column name="sub_section_id" value="3"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Bit Manipulation"/>
+            <column name="sub_section_id" value="3"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Hashing"/>
+            <column name="sub_section_id" value="4"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Stacks"/>
+            <column name="sub_section_id" value="4"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Queues"/>
+            <column name="sub_section_id" value="4"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="LinkedList"/>
+            <column name="sub_section_id" value="4"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Binary Trees"/>
+            <column name="sub_section_id" value="4"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Binary Search Trees"/>
+            <column name="sub_section_id" value="4"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="N ary and Generic Trees"/>
+            <column name="sub_section_id" value="4"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Range Queries"/>
+            <column name="sub_section_id" value="5"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Tries"/>
+            <column name="sub_section_id" value="5"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Graph"/>
+            <column name="sub_section_id" value="5"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Heaps"/>
+            <column name="sub_section_id" value="6"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Greedy"/>
+            <column name="sub_section_id" value="6"/>
+        </insert>
+
+        <insert tableName="${tbl_topic}">
+            <column name="name" value="Dynamic Programming"/>
+            <column name="sub_section_id" value="6"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

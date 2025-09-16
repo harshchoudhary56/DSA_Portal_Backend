@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="insert-tbl_section-data_16_09_2025_07_16" author="${author1}" context="${context_development}">
+        <comment>Inserting Section </comment>
+
+        <insert tableName="${tbl_section}">
+            <column name="name" value="Section 1"/>
+        </insert>
+
+        <insert tableName="${tbl_section}">
+            <column name="name" value="Section 2"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>

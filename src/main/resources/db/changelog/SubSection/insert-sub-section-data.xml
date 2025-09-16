@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="insert-tbl_sub_section-data_16_09_2025_08_40" author="${author1}" context="${context_development}">
+        <comment>Inserting Sub-Section </comment>
+
+        <insert tableName="${tbl_sub_section}">
+            <column name="name" value="Begin With Programming"/>
+            <column name="section_id" value="1"/>
+        </insert>
+
+        <insert tableName="${tbl_sub_section}">
+            <column name="name" value="Gearing Up"/>
+            <column name="section_id" value="1"/>
+        </insert>
+
+        <insert tableName="${tbl_sub_section}">
+            <column name="name" value="Fundamental Algorithms"/>
+            <column name="section_id" value="1"/>
+        </insert>
+
+        <insert tableName="${tbl_sub_section}">
+            <column name="name" value="Fundamental Data Structures"/>
+            <column name="section_id" value="2"/>
+        </insert>
+
+        <insert tableName="${tbl_sub_section}">
+            <column name="name" value="Advance DSA 1"/>
+            <column name="section_id" value="2"/>
+        </insert>
+
+        <insert tableName="${tbl_sub_section}">
+            <column name="name" value="Advance DSA 2"/>
+            <column name="section_id" value="2"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>

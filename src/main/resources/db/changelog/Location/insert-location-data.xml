@@ -21,6 +21,7 @@
             <column name="location_type" value="STATE"/>
             <column name="parent_id" valueComputed="(SELECT id FROM ${tbl_location} WHERE name = 'India')"/>
         </insert>
+
         <insert tableName="${tbl_location}">
             <column name="name" value="Arunachal Pradesh"/>
             <column name="location_type" value="STATE"/>

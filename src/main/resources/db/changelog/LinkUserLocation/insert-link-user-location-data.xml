@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="insert-tbl_user-data_16_09_2025_06_45" author="${author1}" context="${context_development}">
+        <comment>Inserting default records</comment>
+
+        <insert tableName="${tbl_link_user_location}">
+            <column name="user_id" value="1"/>
+            <column name="location_id" value="35"/>
+        </insert>
+
+        <insert tableName="${tbl_link_user_location}">
+            <column name="user_id" value="2"/>
+            <column name="location_id" value="36"/>
+        </insert>
+
+    </changeSet>
+
+</databaseChangeLog>

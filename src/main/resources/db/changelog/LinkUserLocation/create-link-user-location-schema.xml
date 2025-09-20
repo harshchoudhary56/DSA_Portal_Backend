@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="create-tbl_user_16_09_2025_07_00" author="${author1}" context="${context_development}">
+        <comment>Create LinkUserLocation Schema</comment>
+
+        <createTable tableName="${tbl_link_user_location}">
+            <column name="id" type="INT" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+
+            <column name="user_id" type="INT">
+                <constraints nullable="false"
+                             foreignKeyName="fk_user_id"
+                             references="${tbl_user}(id)"/>
+            </column>
+
+            <column name="location_id" type="INT">
+                <constraints nullable="false"
+                             foreignKeyName="fk_location_id"
+                             references="${tbl_location}(id)"/>
+            </column>
+
+        </createTable>
+    </changeSet>
+
+</databaseChangeLog>
